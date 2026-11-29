@@ -28,7 +28,7 @@ fun iniciarSesion(
     if (!validador.esValida(password)) return "Contraseña no válida"
     if (!almacen.usuarioValido(usuario, password)) return "Datos incorrectos"
     almacen.guardarSesion(usuario)
-    return "Sesión iniciada como $usuario"
+    return "Sesión iniciada como $usuario. Saldo: ${almacen.leerSaldo()}"
 }
 
 @Composable
